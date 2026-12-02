@@ -1,0 +1,6 @@
+{
+  "name": "Khám phá Hưng Yên & Yên Mỹ",
+  "description": "Trang web tương tác khám phá du lịch, di sản văn hóa, ẩm thực đặc sắc và trò chơi đố vui về tỉnh Hưng Yên và huyện Yên Mỹ dành cho học sinh và du khách.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
